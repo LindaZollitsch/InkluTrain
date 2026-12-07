@@ -27,16 +27,6 @@ Zeit: 5 Minuten
 Aufgabenstellung: Von welchen der rechtlichen Grundlagen zur Teilhabe haben Sie bereits gehört? Ordnen Sie zu. Grün = kenne ich, orange = habe ich schon mal von gehört, kann ich aber nichts zu sagen, rot = kenne ich nicht.
 
 
-|rechtliche Grundlage               	|<span style="color: red;">rot</span>|<span style="color: orange;">orange</span>|<span style="color: green;">grün</span>|
-|---------------------------------------|-----|-----|-----|
-|
-|Behindertengleichstellungsgesetz (BGG) |<div style="background: linear-gradient(135deg, #f80303 0%, #ec8787 100%); color: red; "></div> |<span style="background-color:yellow">       </span>|<span style="background-color:green">       </span> |
-|Barrierefreie-Informationstechnik-Verordnung (BITV 2.0) |     |     |     | 
-|EU-Richtlinie 2016/2102                |     |     |     |
-|Barrierefreiheitsstärkungsgesetz (BFSG)  |     |     |     |
-
-
-
 <table>
   <caption>rechtliche Grundlagen</caption>
   <thead>
