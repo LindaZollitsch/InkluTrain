@@ -80,23 +80,61 @@ Aufgabenstellung: Von welchen der rechtlichen Grundlagen zur Teilhabe haben Sie 
 
 ### UN-BRK
 
-Präambel: 
+---
 
-"b) in der Erkenntnis, dass die Vereinten Nationen in der Allgemeinen Erklärung der Menshcenrechte und in den Internationalen Menschenrechtspakten verkündet haben und übereingekommen sind, dass jeder Mensch ohne Unterschied Anspruch auf alle darin aufgeführten Rechte und Freiheiten hat"
+- Behinderung als eine Wechselwirkung zwischen Menschen mit Beeinträchtigungen und einstellungs- und umweltbedingten Barrieren
 
-"c) bekräftigend, dass alle Menschenrechte und Grundfreiheiten allgemein gültig und unteilbar sind, einander bedingen und miteinander verknüpft sind und dass Menschen mit Behinferungen der volle Genuss dieser Rechte und Freiheiten ohne Diskriminierung garantiert werden muss"
+- Verbesserung der Chancengleichheit für Menschen mit Behinderungen
 
-"d) unter Hinweis auf den Internationalen Pakt über wirtschaftliche, soziale und kulturelle Rechte, den Internationalen Pakt über bürgerliche und politische Rechte, das Internationale Übereinkommen zur Beseitigung jeder Form von Rassendiskriminierung, das Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau, das Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe, das Übereinkommen über die Rechte des Kindes und das Internationale Übereinkommen zum Schutz der Rechte aller Wanderarbeitnehmer und ihrer Familienangehörigen."
-
-"Behinderung aus der Wechselwirkung zwischen Menschen mit Beeinträchtigungen und einstellungs- und umweltbedingten  Barrieren entsteht"
+Artikel 2 Begriffsbestimmungen: Im Sinne dieses Übereinkommens "bedeutet „universelles Design“ ein Design von Produkten, Umfeldern, Programmen und Dienstleistungen in der Weise, dass sie von allen Menschen möglichst weitgehend ohne eine Anpassung oder ein spezielles Design genutzt werden können. „Universelles  Design“ schließt Hilfsmittel für  bestimmte Gruppen von Menschen mit Behinderungen, soweit sie  benötigt werden, nicht aus. "
 
 
+https://www.publikationen-bundesregierung.de/resource/blob/2277952/2396992/4200e3f37c1ba264b81b41458fbbc065/un-behindertenrechtskonvention-synopse-download-bbmb-data.pdf?download=1
+
+---
+
+"Die Teilhabe von Menschen mit Behinderungen ist ein Menschenrecht"
+
+Die UN-BRK "erfasst Lebensbereiche wie Barrierefreiheit, persönliche Mobilität, Gesundheit, Bildung, Beschäftigung, Rehabilitation, Teilhabe am politischen Leben, Gleichberechtigung und Nichtdiskriminierung"
+
+
+https://www.behindertenbeauftragter.de/DE/AS/rechtliches/un-brk/un-brk-node.html
+
+
+---
+
+Zentrale Forderungen:
+
+- Barrierefreiheit
+
+- Abbau von Sonderstrukturen
+
+- Partizipation
+
+
+https://www.aktion-mensch.de/ueber-uns/das-treibt-uns-an/was-ist-inklusion/un-behindertenkonvention
+
+---
 
 ### BGG
 
 
 ### BITV 2.0
 
+- Bezieht sich auf § 11 Absatz 1 Satz 2 des BGG
+
+- Websites müssen: wahrnehmbar, bedienbar, verständlich und robust sein
+
+--> Erfüllung durch Normen
+
+- sofern nicht durch Normen abgedeckt, müssen Angebote "nach dem Stand der Technik barrierefrei zu gestalten" sein
+
+- Informationen in Deutscher Gebärdensprache und in Leichter Sprache auf der Startseite:
+
+  - wesentliche Inhalte
+  - Navigation
+  - Erklärung zur Barrierefreiheit
+  - Hinweise auf Gebärdensprache  und Leichte Sprache
 
 ### BFSG
 
