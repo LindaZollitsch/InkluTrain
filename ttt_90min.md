@@ -78,6 +78,28 @@ Aufgabenstellung: Von welchen der rechtlichen Grundlagen zur Teilhabe haben Sie 
 
 - Barrierefreiheitsstärkungsgesetz (BFSG): https://www.gesetze-im-internet.de/bfsg/ 
 
+### UN-BRK
+
+Präambel: 
+
+"b) in der Erkenntnis, dass die Vereinten Nationen in der Allgemeinen Erklärung der Menshcenrechte und in den Internationalen Menschenrechtspakten verkündet haben und übereingekommen sind, dass jeder Mensch ohne Unterschied Anspruch auf alle darin aufgeführten Rechte und Freiheiten hat"
+
+"c) bekräftigend, dass alle Menschenrechte und Grundfreiheiten allgemein gültig und unteilbar sind, einander bedingen und miteinander verknüpft sind und dass Menschen mit Behinferungen der volle Genuss dieser Rechte und Freiheiten ohne Diskriminierung garantiert werden muss"
+
+"d) unter Hinweis auf den Internationalen Pakt über wirtschaftliche, soziale und kulturelle Rechte, den Internationalen Pakt über bürgerliche und politische Rechte, das Internationale Übereinkommen zur Beseitigung jeder Form von Rassendiskriminierung, das Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau, das Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe, das Übereinkommen über die Rechte des Kindes und das Internationale Übereinkommen zum Schutz der Rechte aller Wanderarbeitnehmer und ihrer Familienangehörigen."
+
+"Behinderung aus der Wechselwirkung zwischen Menschen mit Beeinträchtigungen und einstellungs- und umweltbedingten  Barrieren entsteht"
+
+
+
+### BGG
+
+
+### BITV 2.0
+
+
+### BFSG
+
 
 # Teilhabe
 
